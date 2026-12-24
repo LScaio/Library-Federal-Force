@@ -1,0 +1,42 @@
+package frc.team10466.lib.openLoopMechanism;
+
+import org.wpilib.driverstation.RobotState;
+import org.wpilib.math.system.DCMotor;
+import org.wpilib.simulation.FlywheelSim;
+import org.wpilib.math.system.Models;
+
+public class OpenLoopMechanismIOSim implements OpenLoopMechanismIO{
+    
+    private final FlywheelSim sim;
+    private double appliedVolts = 0.0;
+
+    public OpenLoopMechanismIOSim(int numMotors, double reduction, double moi){
+        DCMotor motor = DCMotor.getNEO(numMotors);
+
+        this.sim = new FlywheelSim(
+            Models.flywheelFromPhysicalConstants(motor, moi, reduction),
+            motor
+        );  
+    }
+
+    @Override
+    public void updateInputs(OpenLoopMechanismIOInputs inputs) {
+        sim.update(0.02);
+
+        inputs.velocityRpm = sim.getAngularVelocity() * 60.0 / (2.0 * Math.PI); 
+        inputs.appliedVolts = appliedVolts;
+        inputs.currentAmps = sim.getCurrentDraw(); 
+    }
+
+    @Override
+    public void setVoltage(double volts) {
+        appliedVolts = RobotState.isDisabled() ? 0.0 : Math.clamp(volts, -12.0, 12.0);
+        sim.setInputVoltage(appliedVolts);
+    }
+
+    @Override
+    public void stop() {
+        setVoltage(0.0);
+    }
+
+}
