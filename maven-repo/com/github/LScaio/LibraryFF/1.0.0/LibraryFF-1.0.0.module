@@ -1,0 +1,223 @@
+{
+  "formatVersion": "1.1",
+  "component": {
+    "group": "com.github.LScaio",
+    "module": "LibraryFF",
+    "version": "1.0.0",
+    "attributes": {
+      "org.gradle.status": "release"
+    }
+  },
+  "createdBy": {
+    "gradle": {
+      "version": "9.4.1"
+    }
+  },
+  "variants": [
+    {
+      "name": "apiElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-api"
+      },
+      "files": [
+        {
+          "name": "LibraryFF-1.0.0.jar",
+          "url": "LibraryFF-1.0.0.jar",
+          "size": 19684,
+          "sha512": "ccaaa1858485c237b92deb1f9f89f5212d7d6c6fa8b47c9bf11f3488aea0ac82e88647fd714a52652c3ffc8feb79637a4e973fac6d3c387745dd4ee3d5c991d0",
+          "sha256": "f59d543f9554272a5bb4d3ce78a285ddad5d5ac8af6aaf305a1523f84455399a",
+          "sha1": "ff7b35bf2d6f65fd55913956cff2902481392fdb",
+          "md5": "b65beb31603010a9b1ac1bb6bc24a491"
+        }
+      ]
+    },
+    {
+      "name": "runtimeElements",
+      "attributes": {
+        "org.gradle.category": "library",
+        "org.gradle.dependency.bundling": "external",
+        "org.gradle.jvm.version": 17,
+        "org.gradle.libraryelements": "jar",
+        "org.gradle.usage": "java-runtime"
+      },
+      "dependencies": [
+        {
+          "group": "org.wpilib.wpilibj",
+          "module": "wpilibj-java",
+          "version": {
+            "requires": "2027.0.0-alpha-7"
+          }
+        },
+        {
+          "group": "org.wpilib.wpimath",
+          "module": "wpimath-java",
+          "version": {
+            "requires": "2027.0.0-alpha-7"
+          }
+        },
+        {
+          "group": "org.wpilib.ntcore",
+          "module": "ntcore-java",
+          "version": {
+            "requires": "2027.0.0-alpha-7"
+          }
+        },
+        {
+          "group": "org.wpilib.cscore",
+          "module": "cscore-java",
+          "version": {
+            "requires": "2027.0.0-alpha-7"
+          }
+        },
+        {
+          "group": "org.wpilib.cameraserver",
+          "module": "cameraserver-java",
+          "version": {
+            "requires": "2027.0.0-alpha-7"
+          }
+        },
+        {
+          "group": "org.wpilib.hal",
+          "module": "hal-java",
+          "version": {
+            "requires": "2027.0.0-alpha-7"
+          }
+        },
+        {
+          "group": "org.wpilib.wpinet",
+          "module": "wpinet-java",
+          "version": {
+            "requires": "2027.0.0-alpha-7"
+          }
+        },
+        {
+          "group": "org.wpilib.wpiutil",
+          "module": "wpiutil-java",
+          "version": {
+            "requires": "2027.0.0-alpha-7"
+          }
+        },
+        {
+          "group": "org.wpilib.apriltag",
+          "module": "apriltag-java",
+          "version": {
+            "requires": "2027.0.0-alpha-7"
+          }
+        },
+        {
+          "group": "org.wpilib.wpiunits",
+          "module": "wpiunits-java",
+          "version": {
+            "requires": "2027.0.0-alpha-7"
+          }
+        },
+        {
+          "group": "org.wpilib.epilogue",
+          "module": "epilogue-runtime-java",
+          "version": {
+            "requires": "2027.0.0-alpha-7"
+          }
+        },
+        {
+          "group": "org.wpilib.datalog",
+          "module": "datalog-java",
+          "version": {
+            "requires": "2027.0.0-alpha-7"
+          }
+        },
+        {
+          "group": "org.wpilib.drivers",
+          "module": "drivers-java",
+          "version": {
+            "requires": "2027.0.0-alpha-7"
+          }
+        },
+        {
+          "group": "org.wpilib.fields",
+          "module": "fields-java",
+          "version": {
+            "requires": "2027.0.0-alpha-7"
+          }
+        },
+        {
+          "group": "org.wpilib.telemetry",
+          "module": "telemetry-java",
+          "version": {
+            "requires": "2027.0.0-alpha-7"
+          }
+        },
+        {
+          "group": "org.wpilib.tunables",
+          "module": "tunables-java",
+          "version": {
+            "requires": "2027.0.0-alpha-7"
+          }
+        },
+        {
+          "group": "org.wpilib",
+          "module": "annotations-java",
+          "version": {
+            "requires": "2027.0.0-alpha-7"
+          }
+        },
+        {
+          "group": "org.wpilib.thirdparty.opencv",
+          "module": "opencv-java",
+          "version": {
+            "requires": "2027-4.13.0-3"
+          }
+        },
+        {
+          "group": "io.avaje",
+          "module": "avaje-jsonb",
+          "version": {
+            "requires": "3.14"
+          }
+        },
+        {
+          "group": "org.ejml",
+          "module": "ejml-simple",
+          "version": {
+            "requires": "0.46.0"
+          }
+        },
+        {
+          "group": "us.hebi.quickbuf",
+          "module": "quickbuf-runtime",
+          "version": {
+            "requires": "1.4"
+          }
+        },
+        {
+          "group": "org.wpilib.commandsv2",
+          "module": "commandsv2-java",
+          "version": {
+            "requires": "2027.0.0-alpha-7"
+          }
+        },
+        {
+          "group": "com.revrobotics.frc",
+          "module": "REVLib-java",
+          "version": {
+            "requires": "2027.0.0-alpha-9"
+          }
+        }
+      ],
+      "files": [
+        {
+          "name": "LibraryFF-1.0.0.jar",
+          "url": "LibraryFF-1.0.0.jar",
+          "size": 19684,
+          "sha512": "ccaaa1858485c237b92deb1f9f89f5212d7d6c6fa8b47c9bf11f3488aea0ac82e88647fd714a52652c3ffc8feb79637a4e973fac6d3c387745dd4ee3d5c991d0",
+          "sha256": "f59d543f9554272a5bb4d3ce78a285ddad5d5ac8af6aaf305a1523f84455399a",
+          "sha1": "ff7b35bf2d6f65fd55913956cff2902481392fdb",
+          "md5": "b65beb31603010a9b1ac1bb6bc24a491"
+        }
+      ]
+    }
+  ]
+}

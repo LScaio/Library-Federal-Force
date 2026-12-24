@@ -36,4 +36,13 @@ publishing {
             from components.java
         }
     }
+
+    repositories {
+        maven {
+            url = uri("../maven-repo")
+        }
+    }
 }
+
+group = "com.github.LScaio"
+version = "1.0.0"
