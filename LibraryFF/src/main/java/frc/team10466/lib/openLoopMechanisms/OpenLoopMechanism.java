@@ -1,10 +1,10 @@
-package frc.team10466.lib.openLoopMechanism;
+package frc.team10466.lib.openLoopMechanisms;
 
 import org.wpilib.command2.Command;
 import org.wpilib.command2.SubsystemBase;
 import org.wpilib.driverstation.RobotState;
 
-import frc.team10466.lib.openLoopMechanism.OpenLoopMechanismIO.OpenLoopMechanismIOInputs;
+import frc.team10466.lib.openLoopMechanisms.OpenLoopMechanismIO.OpenLoopMechanismIOInputs;
 
 public class OpenLoopMechanism extends SubsystemBase{
 

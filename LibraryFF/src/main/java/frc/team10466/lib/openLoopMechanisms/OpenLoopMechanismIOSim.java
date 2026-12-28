@@ -1,4 +1,4 @@
-package frc.team10466.lib.openLoopMechanism;
+package frc.team10466.lib.openLoopMechanisms;
 
 import org.wpilib.driverstation.RobotState;
 import org.wpilib.math.system.DCMotor;
