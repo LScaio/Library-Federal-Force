@@ -11,7 +11,7 @@ public class ArmPositionMechanismIOSim implements PositionMechanismIO{
     
     private double appliedVolts;
 
-    public ArmPositionMechanismIOSim(int numMotors, double reduction, double moi, double armLengthMeters, double minAngleRads, double maxAngleRads, boolean simulateGravity, double startingAngleRads){
+    public ArmPositionMechanismIOSim(int numMotors, double reduction, double moi, double armLengthMeters, double minAngleDegs, double maxAngleDegs, boolean simulateGravity, double startingAngleDegs){
     this.sim = new SingleJointedArmSim(
         DCMotor.getNEO(numMotors), 
         reduction, 
@@ -20,7 +20,7 @@ public class ArmPositionMechanismIOSim implements PositionMechanismIO{
         Math.toRadians(minAngleDegs),
         Math.toRadians(maxAngleDegs),
         simulateGravity, 
-        startingAngleRads);
+        Math.toRadians(startingAngleDegs));
     }
     
     @Override
