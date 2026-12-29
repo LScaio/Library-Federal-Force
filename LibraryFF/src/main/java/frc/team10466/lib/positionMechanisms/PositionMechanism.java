@@ -94,7 +94,7 @@ public class PositionMechanism extends SubsystemBase{
     return pid.atGoal() && Math.abs(inputs.position - goalMeters) <= tolerance;
     }
 
-    public Command goToPositionCommand(double positionMeters){
+    public Command  (double positionMeters){
         return
         runOnce(() -> setGoal(positionMeters)).andThen(Commands.waitUntil(this::atGoal)); 
     }

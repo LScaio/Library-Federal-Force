@@ -27,8 +27,8 @@ public class ArmPositionMechanismIOSim implements PositionMechanismIO{
     public void updateInputs(PositionMechanismIOInputs inputs) {
         sim.update(0.02);
 
-        inputs.position = sim.getAngle();        
-        inputs.velocityMetersPerSec = sim.getVelocity(); 
+        inputs.position = Math.toDegrees(sim.getAngleRads());
+        inputs.velocityMetersPerSec = Math.toDegrees(sim.getVelocityRadPerSec()); 
         inputs.appliedVolts = appliedVolts;
         inputs.currentAmps = sim.getCurrentDraw();    
     }
