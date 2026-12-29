@@ -37,7 +37,7 @@ public class PositionMechanismIOSparkMax implements PositionMechanismIO{
         leaderMotor.configure(leaderConfig, ResetMode.kResetSafeParameters, PersistMode.kPersistParameters);
         for (SparkMax follower : followersMotor) {follower.configure(followersConfig,ResetMode.kResetSafeParameters,PersistMode.kPersistParameters);}
 
-        encoderMotor.setPosition(offset);
+        encoderMotor.setPosition(offset / conversionFactor);
     }
 
     @Override
