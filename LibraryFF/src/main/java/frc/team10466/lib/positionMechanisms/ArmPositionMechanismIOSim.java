@@ -17,8 +17,8 @@ public class ArmPositionMechanismIOSim implements PositionMechanismIO{
         reduction, 
         moi, 
         armLengthMeters, 
-        minAngleRads, 
-        maxAngleRads, 
+        Math.toRadians(minAngleDegs),
+        Math.toRadians(maxAngleDegs),
         simulateGravity, 
         startingAngleRads);
     }
